@@ -19,25 +19,12 @@ The session is a half-day event, planned to balance visibility, participation an
 
 ## Invited speakers
 
-The list below is tentative and reflects the proposal as accepted.
-
-> **To complete:** mark which invitations have been sent, which have been accepted, and remove anyone who declines. Publishing unconfirmed names is a reputational risk for the lab, so consider keeping this list private until confirmations arrive, or labelling each entry as invited or confirmed.
-
-* Belén Almeida (Universidad de Alcalá), on Red Charta and historical correspondence.
-* Sarah Oberbichler (University of Luxembourg), on AI for digital history.
-* Frank Fischer (Freie Universität Berlin), head of DraCor (Drama Corpora).
-* Sally Chambers (DARIAH-EU), on infrastructure and community building.
-* Benjamin Kiessling and Peter Stokes (EPHE, PSL), developers of eScriptorium and HTR technology.
-* Antoine Isaac (Europeana), R&D manager.
-* Maria Eskevich (Huygens Institute, KNAW), on CLARIN, DARIAH and ParlaCLARIN.
-* Tobias Blanke (University of Amsterdam), on AI, culture and society, founding director of DARIAH.
-
-> **To complete:** confirm affiliations. The proposal abbreviates several of them (FUB, UAH, EPHE-PSL), and at least one speaker has moved institution in recent years. Each entry should also carry a link to a personal or institutional page.
+To be completed.
 
 ## Keynote
 
-> **To complete:** the keynote speaker is not named in the proposal. Decide whether the keynote comes from the invited list above or from outside it, and announce the title and abstract once available.
+To be completed.
 
 ## Posters
 
-> **To complete:** explain how posters are selected (open call, invitation, or both), the expected format, and whether an abstract must be submitted in advance. See [Participate]({{ '/participate/' | relative_url }}).
+How posters are selected (open call, invitation, or both), the expected format, and whether an abstract must be submitted in advance will be detailed here. See [Participate]({{ '/participate/' | relative_url }}).
