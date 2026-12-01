@@ -26,7 +26,7 @@ One reason the first edition is a workshop is the abundance of candidate materia
 ## Related evaluation initiatives
 
 * CHiC, Cultural Heritage in CLEF, on retrieval over cultural heritage collections.
-* HIPE, Identifying Historical People, Places and other Entities, at CLEF 2020 and 2022.
+* [HIPE](https://hipe-eval.github.io/), Identifying Historical People, Places and other Entities, at CLEF 2020, 2022 and 2026.
 * PastReader, at IberLEF, on historical newspapers.
 * HISEMOTIONS, at IberLEF, on emotion analysis in historical texts.
 * NewsEye, H2020 project on historical newspapers.
