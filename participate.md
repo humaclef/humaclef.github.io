@@ -15,7 +15,7 @@ permalink: /participate/
 
 Because the first edition is a workshop rather than a campaign, participation does not involve submitting system runs. Contributions are expected in the form of position papers, dataset and resource descriptions, presentations of ongoing initiatives, and posters.
 
-> **To complete:** this section describes intentions, not decisions. Confirm which contribution types are accepted, whether they are peer reviewed, the page limits, the template (CEUR-WS single-column is the usual choice for CLEF working notes), the submission system (EasyChair or similar), and whether accepted contributions appear in the CLEF working notes.
+> **To complete:** Which contribution types are accepted, whether they are peer reviewed, the page limits, the template (CEUR-WS single-column is the usual choice for CLEF working notes), the submission system (EasyChair or similar), and whether accepted contributions appear in the CLEF working notes.
 
 ## Important dates
 
