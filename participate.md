@@ -19,19 +19,17 @@ Because the first edition is a workshop rather than a campaign, participation do
 
 ## Important dates
 
-> **To complete:** the entire calendar. Align it with the official CLEF schedule for the edition, and mirror it on the [home page]({{ '/' | relative_url }}).
-
 | Milestone | Date |
-| --- | --- |
-| Call for contributions | TO COMPLETE |
-| Submission deadline | TO COMPLETE |
-| Notification | TO COMPLETE |
-| Camera-ready | TO COMPLETE |
-| Workshop | TO COMPLETE |
+|---|---|
+| Call for contributions | 18 January 2027 |
+| Submission deadline | 21 May 2027 |
+| Notification | 21 June 2027 |
+| Camera-ready | 2 July 2027 |
+| Workshop | 7–10 September 2027 (exact day to be confirmed) |
+
+All deadlines are 23:59 Anywhere on Earth (AoE).
 
 ## Registration
 
-Participation in a CLEF lab session normally requires registration for the CLEF conference.
-
-> **To complete:** link to the registration page of the corresponding CLEF edition, state whether separate lab registration is needed, and indicate whether remote attendance is possible.
+Participation in a CLEF lab session requires [registration](https://clef-labs-registration.dipintra.it/)
 
